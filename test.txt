@@ -1,0 +1,4018 @@
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+@echo off
+echo ===== TFTP Server Debug Test =====
+
+echo 1. Killing any existing servers...
+taskkill /f /im tftp_server.exe 2>nul
+timeout /t 2 >nul
+
+echo 2. Compiling with debug info...
+g++ -o tftp_server.exe tftp_server.cpp -lws2_32 -std=c++11 -g
+
+echo 3. Creating test file...
+fsutil file createnew test.bin 1024 >nul 2>&1
+
+echo 4. Starting server in new window...
+start "TFTP Debug Server" tftp_server.exe
+
+echo 5. Waiting for server to start...
+timeout /t 5 >nul
+
+echo 6. Checking if server is running...
+tasklist | findstr "tftp_server.exe" >nul
+if %errorlevel% == 0 (
+    echo ✓ Server is running
+) else (
+    echo ✗ Server failed to start
+    goto :error
+)
+
+echo 7. Testing with diagnostic client...
+tftp_diagnose.exe
+
+echo 8. Testing with Windows TFTP client...
+tftp -i 127.0.0.1 GET test.bin downloaded.bin
+
+echo 9. Showing server log...
+echo ===== SERVER LOG =====
+type tftp_server.log
+
+goto :end
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
+
+:error
+echo.
+echo ⚠️  Server failed to start properly
+echo Check if port 69 is available and you have administrator privileges
+
+:end
+echo.
+echo ===== Test Complete =====
+pauseThis is a test file 
